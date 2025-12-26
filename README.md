@@ -4,7 +4,7 @@ Bu depo, **Lucky Jet sinyalleri** ve **Lucky Jet Telegram botu** hakkında kapsa
 
 ## ✅ SİNYAL BOTUNU AL 🚀
 👉 **Telegram’da aç:** https://t.me/LuckyJetSignals1WBot
-
+                       https://t.me/LuckyJetSignalsHUB
 ---
 
 ## 🔷 Lucky Jet Nedir?
